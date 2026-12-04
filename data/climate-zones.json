@@ -1,0 +1,51 @@
+{
+  "_source": "TOTEE 20701-1",
+  "_revisionDate": null,
+  "_status": "TODO - transcribe from official PDF, do not fill from memory",
+  "zones": {
+    "A": {
+      "label": { "el": "Ζώνη Α", "en": "Zone A" },
+      "hddRange": [null, null],
+      "thetaEDesign": null,
+      "thetaEDesignCool": null,
+      "hdd": null,
+      "thetaEMonthly": [null, null, null, null, null, null, null, null, null, null, null, null],
+      "thetaColdWaterMonthly": [null, null, null, null, null, null, null, null, null, null, null, null],
+      "note": "TOTEE table ref"
+    },
+    "B": {
+      "label": { "el": "Ζώνη Β", "en": "Zone B" },
+      "hddRange": [null, null],
+      "thetaEDesign": null,
+      "thetaEDesignCool": null,
+      "hdd": null,
+      "thetaEMonthly": [null, null, null, null, null, null, null, null, null, null, null, null],
+      "thetaColdWaterMonthly": [null, null, null, null, null, null, null, null, null, null, null, null],
+      "note": "TOTEE table ref"
+    },
+    "C": {
+      "label": { "el": "Ζώνη Γ", "en": "Zone C" },
+      "hddRange": [null, null],
+      "thetaEDesign": null,
+      "thetaEDesignCool": null,
+      "hdd": null,
+      "thetaEMonthly": [null, null, null, null, null, null, null, null, null, null, null, null],
+      "thetaColdWaterMonthly": [null, null, null, null, null, null, null, null, null, null, null, null],
+      "note": "TOTEE table ref"
+    },
+    "D": {
+      "label": { "el": "Ζώνη Δ", "en": "Zone D" },
+      "hddRange": [null, null],
+      "thetaEDesign": null,
+      "thetaEDesignCool": null,
+      "hdd": null,
+      "thetaEMonthly": [null, null, null, null, null, null, null, null, null, null, null, null],
+      "thetaColdWaterMonthly": [null, null, null, null, null, null, null, null, null, null, null, null],
+      "note": "TOTEE table ref"
+    }
+  },
+  "prefectures": {
+    "_comment": "map prefecture or municipality -> zone, e.g. \"Αττικής\": \"B\"",
+    "_status": "TODO"
+  }
+}

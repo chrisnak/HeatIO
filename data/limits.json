@@ -1,0 +1,30 @@
+{
+  "_source": "TOTEE 20701-1",
+  "_revisionDate": null,
+  "_status": "TODO - transcribe from official PDF. Compliance flags stay disabled until populated.",
+  "_note": "Limits are zone-dependent. Do not interpolate. Null = not available for that zone.",
+
+  "maxU": {
+    "A": { "wall": null, "roof": null, "floor": null, "window": null, "door": null },
+    "B": { "wall": null, "roof": null, "floor": null, "window": null, "door": null },
+    "C": { "wall": null, "roof": null, "floor": null, "window": null, "door": null },
+    "D": { "wall": null, "roof": null, "floor": null, "window": null, "door": null }
+  },
+
+  "specificHeatLoss": {
+    "_unit": "W/(m2*K)",
+    "_note": "Building envelope specific heat loss limit, per zone",
+    "A": null,
+    "B": null,
+    "C": null,
+    "D": null
+  },
+
+  "benchmarks": {
+    "_note": "Informational comparison values, per zone",
+    "A": { "heatingKwhM2": null, "coolingKwhM2": null, "primaryKwhM2": null },
+    "B": { "heatingKwhM2": null, "coolingKwhM2": null, "primaryKwhM2": null },
+    "C": { "heatingKwhM2": null, "coolingKwhM2": null, "primaryKwhM2": null },
+    "D": { "heatingKwhM2": null, "coolingKwhM2": null, "primaryKwhM2": null }
+  }
+}

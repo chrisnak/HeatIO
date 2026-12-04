@@ -1,0 +1,54 @@
+{
+  "_status": "TODO - values must be verified against typical Greek construction data before shipping",
+  "_note": "Starting points only. Every value is editable in the UI and the report records which fields came from an archetype rather than a measurement.",
+  "_source": null,
+  "_revisionDate": null,
+
+  "eras": {
+    "pre1980": {
+      "label": { "el": "Προ του 1980", "en": "Pre-1980" },
+      "description": { "el": "Άοπλη τοιχοποιία, χωρίς μόνωση", "en": "Uninsulated masonry" },
+      "u": { "wall": null, "roof": null, "floor": null, "window": null, "door": null },
+      "ach": null,
+      "wallLayers": [
+        { "materialId": "plaster", "thickness": 0.02 },
+        { "materialId": "brick", "thickness": 0.20 },
+        { "materialId": "plaster", "thickness": 0.02 }
+      ]
+    },
+    "1980to2000": {
+      "label": { "el": "1980–2000", "en": "1980–2000" },
+      "description": { "el": "Πρώτη θερμομόνωση, συχνά ανεπαρκής", "en": "First insulation, often thin" },
+      "u": { "wall": null, "roof": null, "floor": null, "window": null, "door": null },
+      "ach": null,
+      "wallLayers": [
+        { "materialId": "plaster", "thickness": 0.02 },
+        { "materialId": "brick", "thickness": 0.09 },
+        { "materialId": "eps", "thickness": 0.03 },
+        { "materialId": "brick", "thickness": 0.09 },
+        { "materialId": "plaster", "thickness": 0.02 }
+      ]
+    },
+    "post2010": {
+      "label": { "el": "Μετά το 2010 (ΚΕΝΑΚ)", "en": "Post-2010 (KENAK)" },
+      "description": { "el": "Σύγχρονη μόνωση, θερμοδιακοπτόμενα κουφώματα", "en": "Modern insulation, thermal-break frames" },
+      "u": { "wall": null, "roof": null, "floor": null, "window": null, "door": null },
+      "ach": null,
+      "wallLayers": [
+        { "materialId": "plaster", "thickness": 0.02 },
+        { "materialId": "brick", "thickness": 0.09 },
+        { "materialId": "eps", "thickness": 0.06 },
+        { "materialId": "brick", "thickness": 0.09 },
+        { "materialId": "plaster", "thickness": 0.02 }
+      ]
+    }
+  },
+
+  "unheatedBoundaryDefaults": {
+    "_note": "b-factor defaults for buffer spaces, by buffer type",
+    "ventilatedAttic": null,
+    "enclosedAttic": null,
+    "stairwell": null,
+    "basement": null
+  }
+}
